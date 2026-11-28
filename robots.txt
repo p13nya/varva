@@ -1,0 +1,3 @@
+User-agent:*
+Disallow:/img/
+Sitemap: https://p13nya.github.io/varva/sitemap.xml
