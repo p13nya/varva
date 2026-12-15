@@ -33804,6 +33804,18 @@ Version: 1.0.0
   overflow: hidden;
 }
 
+.about-text-block p { line-height: 1.75; }
+.about-services-list { list-style: none; padding-left: 0; margin: 0; }
+.about-services-list li { position: relative; padding-left: 28px; margin-bottom: 10px; font-size: 18px; line-height: 1.6; }
+.about-services-list li::before {
+    content: "\f00c";
+    font-family: "Font Awesome 6 Pro", "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute; left: 0; top: 2px;
+    color: var(--theme-color, #FF4F38);
+    font-size: 16px;
+}
+
 /* Medium devices */
 @media (max-width: 991px) {
   .price-card .price_card-wrap .th-btn {
