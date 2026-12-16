@@ -400,41 +400,61 @@ Contact Area
         <div class="container">
             <div class="row gy-40 gx-40 justify-content-center">
                 <div class="col-xl-5" data-cue="slideInUp">
-                    <div class="info-wrap style2" data-cue="slideInUp">
-                        <div class="top">
-                            <h4 class="box-title">Let’s working together</h4>
-                            <p class="box-text">Thank you for your interest in Attach Web Agency. We're excited to hear from you and discuss...</p>
-                        </div>
+    <div class="info-wrap style2" data-cue="slideInUp" itemscope itemtype="https://schema.org/LocalBusiness">
+        <div class="top">
+            <h4 class="box-title" itemprop="name">Babet</h4>
+            <p class="box-text">Thank you for your interest in Babet. We're excited to hear from you and discuss your pet's grooming needs.</p>
+        </div>
 
-                        <div class="info-box" data-cue="slideInUp">
-                            <div class="box-icon">
-                                <img src="assets/img/icon/con-call.svg" alt="img">
-                            </div>
-                            <div class="content">
-                                <h4 class="box-title">Call Us For Query</h4>
-                                <p class="box-text"><a href="tel:+58-12553158">(+58-125) 25-3158</a></p>
-                            </div>
-                        </div>
-                        <div class="info-box" data-cue="slideInUp">
-                            <div class="box-icon">
-                                <img src="assets/img/icon/con-email.svg" alt="img">
-                            </div>
-                            <div class="content">
-                                <h4 class="box-title">Email Anytime</h4>
-                                <p class="box-text"><a href="mailto:info@Babet.chat.com">info@Babet.chat.com</a></p>
-                            </div>
-                        </div>
-                        <div class="info-box" data-cue="slideInUp">
-                            <div class="box-icon">
-                                <img src="assets/img/icon/con-location.svg" alt="img">
-                            </div>
-                            <div class="content">
-                                <h4 class="box-title">Visit Our Office</h4>
-                                <p class="box-text">15 Maniel Lane, Front Line Berlin</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <div class="info-box" data-cue="slideInUp">
+            <div class="box-icon">
+                <img src="assets/img/icon/con-call.svg" alt="img">
+            </div>
+            <div class="content">
+                <h4 class="box-title">Call Us For Query</h4>
+                <p class="box-text">
+                    <a href="tel:+001203456789" itemprop="telephone">+00-(120) 3456 789</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="info-box" data-cue="slideInUp">
+            <div class="box-icon">
+                <img src="assets/img/icon/con-email.svg" alt="img">
+            </div>
+            <div class="content">
+                <h4 class="box-title">Email Anytime</h4>
+                <p class="box-text">
+                    <a href="mailto:infomail123@domain.com" itemprop="email">infomail123@domain.com</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="info-box" data-cue="slideInUp">
+            <div class="box-icon">
+                <img src="assets/img/icon/con-location.svg" alt="img">
+            </div>
+            <div class="content">
+                <h4 class="box-title">Visit Our Office</h4>
+                <p class="box-text" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                    <span itemprop="streetAddress">West 2nd lane, Inner circular road</span>,
+                    <span itemprop="addressLocality">New York</span>,
+                    <span itemprop="addressRegion">NY</span>,
+                    <span itemprop="addressCountry">US</span>
+                </p>
+            </div>
+        </div>
+
+        <!-- Скрытые данные для полноты схемы -->
+        <div itemprop="geo" itemscope itemtype="https://schema.org/GeoCoordinates" style="display:none">
+            <meta itemprop="latitude" content="40.7128">
+            <meta itemprop="longitude" content="-74.0060">
+        </div>
+        <link itemprop="url" href="https://p13nya.github.io/varva/contact.html">
+        <link itemprop="image" href="https://p13nya.github.io/varva/assets/img/logo.svg">
+        <meta itemprop="priceRange" content="$$">
+    </div>
+</div>
                 <div class="col-xl-7">
                     <div class="contact-form-v1">
                         <form action="mail.php" method="POST" class="contact-form ajax-contact">
@@ -686,6 +706,39 @@ Map Area
 
     <!-- Main Js File -->
     <script src="assets/js/main.js"></script>
+	<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://babet.example.com/#localbusiness",
+  "name": "Babet",
+  "image": "https://babet.example.com/assets/img/logo.svg",
+  "url": "https://babet.example.com/contact.html",
+  "telephone": "+00-120-3456-789",
+  "email": "infomail123@domain.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "West 2nd lane, Inner circular road",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 40.7128,
+    "longitude": -74.0060
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "19:00"
+    }
+  ],
+  "priceRange": "$$"
+}
+</script>
 </body>
 
 </html>
